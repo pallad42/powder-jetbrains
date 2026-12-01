@@ -1,0 +1,59 @@
+name: Bug report
+description: A colour looks off, something is hard to read or does not work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Powder changes how the IDE looks, so a screenshot helps the most.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: What looks wrong, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to see it
+      description: Which window, tool window, popup or file shows the problem? For code, paste a short snippet.
+      placeholder: |
+        1. Open ...
+        2. Click ...
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot or recording
+      description: Drag and drop images or a video here.
+  - type: input
+    id: ide
+    attributes:
+      label: IDE and version
+      description: Help | About, e.g. IntelliJ IDEA 2026.2.3, PyCharm 2026.2.1
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: e.g. macOS 26.1, Windows 11, Ubuntu 26.04
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language and file type
+      description: For syntax colours; name the language plugin too if it is not bundled.
+      placeholder: e.g. PHP, Vue (Vue.js plugin)
+  - type: input
+    id: powder
+    attributes:
+      label: Powder version and changed colours
+      description: Settings | Plugins shows the version; list colour scheme settings you changed yourself.
+      placeholder: e.g. 0.1.1, Language Defaults comments
+  - type: textarea
+    id: other
+    attributes:
+      label: Anything else
+      description: Other plugins that change the UI, Frost, Background Image...

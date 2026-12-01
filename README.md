@@ -18,10 +18,17 @@
 </p>
 
 <p align="center">
+  <a href="https://plugins.jetbrains.com/plugin/36514-powder"><img src="https://img.shields.io/jetbrains/plugin/v/36514-powder?label=Marketplace" alt="JetBrains Marketplace"></a>
   <img src="https://img.shields.io/badge/JetBrains%20IDEs-2026.2%2B-blue" alt="JetBrains IDEs 2026.2+">
   <img src="https://img.shields.io/badge/UI-Islands-lightgrey" alt="Islands UI">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/status-early%20access-orange" alt="Early access">
+  <a href="https://github.com/pallad42/powder-jetbrains/actions/workflows/build.yml"><img src="https://github.com/pallad42/powder-jetbrains/actions/workflows/build.yml/badge.svg" alt="Build"></a>
+</p>
+
+<p align="center">
+  <b>Early access:</b> tested with IntelliJ IDEA 2026.2; other JetBrains IDEs 2026.2+ should work too.
+  A colour looks off or something is hard to read? Please <a href="https://github.com/pallad42/powder-jetbrains/issues">open an issue</a>.
 </p>
 
 <p align="center">
@@ -46,12 +53,23 @@ pastel accents.
 - **Terminal included.** Terminal and console colours come from the same palette.
 - **Bundled font.** Bitstream Vera Sans Mono 13.5 with line height 1.1, applied to the editor once when you switch
   the theme on - change it any time afterwards.
-- **Pairs with [Frost](https://github.com/pallad42/frost-jetbrains)** for translucent, blurred IDE windows.
+- **Pairs with [Frost](https://plugins.jetbrains.com/plugin/35016-frost)** for translucent, blurred IDE windows
+  (macOS).
+
+Switch it on: **Settings | Appearance & Behavior | Appearance | Theme → Powder**. The editor colour scheme follows
+the theme.
+
+**Early access:** tested with IntelliJ IDEA 2026.2; other JetBrains IDEs 2026.2+ (PyCharm, WebStorm, PhpStorm,
+GoLand...) should work too. A colour looks off or something is hard to read? Please report it on
+[GitHub Issues](https://github.com/pallad42/powder-jetbrains/issues).
 <!-- Plugin description end -->
 
 ## Install
 
-**From disk** (Powder is not on JetBrains Marketplace yet):
+**From [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/36514-powder):** <kbd>Settings</kbd> → <kbd>Plugins</kbd> → <kbd>Marketplace</kbd>, search for **Powder**,
+Install, then pick **Powder** in <kbd>Settings</kbd> → <kbd>Appearance & Behavior</kbd> → <kbd>Appearance</kbd> → <kbd>Theme</kbd>.
+
+**From disk:**
 
 1. Download `powder-<version>.zip` from [Releases](https://github.com/pallad42/powder-jetbrains/releases), or build it
    with `./gradlew buildPlugin`.
@@ -112,7 +130,7 @@ Yes. Pick any font afterwards - the theme and the colour scheme do not depend on
 <details>
 <summary><b>How do I get translucent, blurred windows?</b></summary>
 
-Install [Frost](https://github.com/pallad42/frost-jetbrains) next to Powder (macOS only for now).
+Install [Frost](https://plugins.jetbrains.com/plugin/35016-frost) next to Powder (macOS only for now).
 </details>
 
 ## Build
@@ -155,8 +173,15 @@ It needs `javap` from a JDK, and lists any keys that still need a role in `langu
 
 1. Bump `version` in `build.gradle.kts` and the change notes in `plugin.xml`, push. The Marketplace description is
    built from the part of this README between the `Plugin description` markers.
-2. Publish a GitHub release tagged `v<version>`. CI builds and verifies the plugin, attaches the zip to the release
-   and uploads it to JetBrains Marketplace (needs the `PUBLISH_TOKEN` repository secret).
+2. Publish a GitHub release tagged `v<version>`. That is the whole deployment: the Release workflow
+   (`.github/workflows/release.yml`) builds and verifies the plugin, attaches the zip to the release and publishes it
+   to [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/36514-powder) with the `PUBLISH_TOKEN` repository
+   secret. No manual upload to Marketplace is needed.
+
+## Contributing
+
+Issues and pull requests are welcome. Found a colour that looks off, or a language or part of the UI that is not
+covered? Open an issue - a screenshot helps a lot.
 
 ## Credits
 

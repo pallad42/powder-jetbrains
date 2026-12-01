@@ -4,6 +4,10 @@
     <vendor url="https://github.com/pallad42/powder-jetbrains">pallad42</vendor>
 
     <change-notes><![CDATA[
+        <p><b>0.1.1</b></p>
+        <ul>
+            <li>Updated plugin description.</li>
+        </ul>
         <p><b>0.1.0</b> - first release.</p>
     ]]></change-notes>
 
